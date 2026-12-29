@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="332" viewBox="0 0 860 332" role="img" aria-label="SAE research methodology">
+ <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#557870"/></marker></defs>
+ <rect x="1" y="1" width="858" height="330" rx="14" fill="#f5faf8" stroke="#d3e3dc"/>
+ <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+ <g fill="#ffffff" stroke="#9cbcaf" stroke-width="1.2">
+   <rect x="30" y="20" width="244" height="48" rx="8"/>
+   <rect x="308" y="20" width="244" height="48" rx="8"/>
+   <rect x="586" y="20" width="244" height="48" rx="8"/>
+ </g>
+ <g font-size="14" font-weight="700" fill="#24483e">
+  <text x="152" y="40">Survey area &amp; profile</text><text x="430" y="40">Road network</text><text x="708" y="40">DEM &amp; administrative boundaries</text>
+ </g>
+ <g font-size="12" fill="#55746b"><text x="152" y="56">AOI and survey requirements</text><text x="430" y="56">OpenStreetMap / routing</text><text x="708" y="56">Geographic context</text></g>
+ <g fill="none" stroke="#557870" stroke-width="1.5" stroke-linejoin="round">
+  <path d="M430 68V82H152M708 68V82H430"/><path d="M152 68V96" marker-end="url(#arrow)"/>
+  <path d="M274 125H308" marker-end="url(#arrow)"/>
+  <path d="M552 125H586" marker-end="url(#arrow)"/>
+  <path d="M708 152V174H430V190" marker-end="url(#arrow)"/>
+  <path d="M430 174H152V190" marker-end="url(#arrow)"/>
+  <path d="M152 240V254H430M430 240V254V266" marker-end="url(#arrow)"/>
+ </g>
+ <g stroke="#75a38e" stroke-width="1.4" fill="#dbeee3">
+  <rect x="30" y="98" width="244" height="54" rx="8"/>
+  <rect x="308" y="98" width="244" height="54" rx="8"/>
+  <rect x="586" y="98" width="244" height="54" rx="8"/>
+  <rect x="30" y="192" width="244" height="48" rx="8"/>
+  <rect x="308" y="192" width="244" height="48" rx="8"/>
+ </g>
+ <g fill="#214c3d" font-weight="700" font-size="15"><text x="152" y="120">Spatial data preparation</text><text x="430" y="120">Genetic Algorithm</text><text x="708" y="120">NSGA-II</text><text x="152" y="213">Evaluate GCP configuration</text><text x="430" y="213">Plan ground survey route</text></g>
+ <g fill="#416a5c" font-size="12.5"><text x="152" y="137">Candidate generation</text><text x="430" y="137">Initial solution search</text><text x="708" y="137">Multi-objective Pareto refinement</text><text x="152" y="229">Placement criteria</text><text x="430" y="229">ACO ordering</text></g>
+ <rect x="308" y="268" width="244" height="46" rx="8" fill="#225a49" stroke="#225a49"/>
+ <text x="430" y="287" fill="#ffffff" font-weight="700" font-size="15">WebGIS planning output</text><text x="430" y="302" fill="#dcf3e7" font-size="12">Review and export</text>
+ </g>
+</svg>
