@@ -12,9 +12,12 @@ This research combines **evolutionary optimization, spatial analysis and road-ne
 
 ## My contribution
 
-- **Evolutionary optimization:** Worked on genetic algorithm (GA) and NSGA-II methods for GCP configuration search and multi-objective optimization.
-- **System development:** Contributed to developing and improving the WebGIS features supporting the optimization workflow.
-- **Research communication:** Co-authored the study and served as the primary presenter at SAE 2026.
+- **Spatial data preparation:** Prepared and processed input geospatial data for candidate GCP generation and accessibility assessment.
+- **Fitness evaluation:** Contributed to defining and implementing evaluation criteria for GCP distribution, spatial coverage and accessibility, translating survey requirements into measurable optimization objectives.
+- **Genetic Algorithm (GA):** Contributed to developing the GA-based search for GCP configurations and incorporating placement criteria into fitness evaluation.
+- **Multi-objective optimization (NSGA-II):** Worked on Pareto-based refinement to examine competing GCP placement objectives and support the selection of suitable configurations.
+- **Testing & system development:** Tested and compared optimization methods, evaluated candidate layouts, and contributed to improving the WebGIS workflow and features.
+- **Research communication:** Co-authored the study and served as the **primary presenter at SAE 2026**, explaining the research problem, methodology and optimization workflow.
 
 ## Research workflow
 
@@ -70,5 +73,4 @@ The results interface presents selected GCPs, optimization criteria, alternative
 | Evolutionary optimization | GA, NSGA-II and ACO (research methodology) |
 | Spatial data & analysis | DEM, administrative boundaries, OpenStreetMap, OSRM, road-network routing, spatial suitability |
 | GA WebGIS prototype | Python, FastAPI, PostgreSQL/PostGIS, Leaflet, REST API, GeoJSON |
-
-**Languages:** Python · JavaScript · SQL · HTML · CSS
+| Languages | Python, JavaScript, SQL, HTML, CSS |
