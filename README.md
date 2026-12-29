@@ -38,13 +38,15 @@ The approach considers **where GCPs should be placed** separately from **how the
 | Explore competing objectives | Non-dominated Sorting Genetic Algorithm II (NSGA-II) | Refine solutions and identify Pareto alternatives for comparing trade-offs among placement criteria. |
 | Plan ground survey visits | Ant Colony Optimization (ACO) | Support visit-order optimization using road-network information. |
 
-The GA prototype treats road proximity as a continuous preference rather than automatically discarding candidates far from roads. Its weighted objective considers coverage, uniformity, boundary–interior balance and accessibility. The research extends the planning framework to multi-objective evaluation and terrain suitability, allowing alternatives to be examined without interpreting a single fitness score as proof of mapping quality.
+The research evaluates spatial coverage, uniformity, boundary–interior balance, accessibility and terrain suitability as complementary criteria. GA searches for a weighted solution, while NSGA-II explores alternatives with different trade-offs. The ground survey route is a separate planning task, not a UAV flight path.
 
-## WebGIS & practical application
+## Validation & practical application
 
 The WebGIS links the optimization workflow to map-based decision support. Survey teams can delineate the study area, review candidate and selected GCP locations, examine reported evaluation criteria and visualize the planned ground survey route.
 
-The demonstrated results include optimized layouts, Pareto alternatives and modeled travel estimates. These provide a basis for evaluating fieldwork plans, not a substitute for field verification. Actual accessibility must be checked on site, and independent checkpoints and photogrammetric post-processing are required to assess positional accuracy.
+The SAE research demonstration presents optimized layouts, Pareto alternatives and modeled ground travel estimates. Subsequent local software validation compared GA, NSGA-II and their hybrid across synthetic scenarios under consistent scoring criteria and approximately matched evaluation budgets. The comparison illustrates that a higher weighted score and better performance on an individual criterion need not identify the same solution. The upgraded local build also includes automated checks and interface validation.
+
+These results support planning decisions, not claims of measured fieldwork savings or photogrammetric accuracy. Actual accessibility requires field verification, and independent checkpoints and photogrammetric post-processing are needed to assess positional accuracy.
 
 ## Demonstration
 
@@ -64,13 +66,14 @@ The results interface presents selected GCPs, optimization criteria, alternative
   <img src="demo-gcp-optimization.png" alt="WebGIS results displaying selected GCPs, optimization metrics and the modeled survey route." width="850" />
 </p>
 
-[Explore the live WebGIS](https://uav-gcp-webgis.onrender.com/)
+[Explore the SAE research WebGIS demonstration](https://uav-gcp-webgis.onrender.com/)
 
 ## Technology stack
 
 | Layer | Technologies & methods |
 | :--- | :--- |
-| Evolutionary optimization | GA, NSGA-II and ACO (research methodology) |
+| Evolutionary optimization | Genetic Algorithm (GA), NSGA-II, hybrid GA–NSGA-II; ACO for ground survey visit ordering |
 | Spatial data & analysis | DEM, administrative boundaries, OpenStreetMap, OSRM, road-network routing, spatial suitability |
-| GA WebGIS prototype | Python, FastAPI, PostgreSQL/PostGIS, Leaflet, REST API, GeoJSON |
+| WebGIS application | Python, FastAPI, Leaflet, REST API, GeoJSON |
+| Data storage | PostgreSQL/PostGIS support; SQLite for local operation |
 | Languages | Python, JavaScript, SQL, HTML, CSS |
