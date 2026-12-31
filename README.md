@@ -68,6 +68,8 @@ The results interface presents selected GCPs, optimization criteria, alternative
 
 [Explore the SAE research WebGIS demonstration](https://uav-gcp-webgis.onrender.com/)
 
+The linked demonstration is the SAE research deployment; the later validated local archive has not been deployed to that instance.
+
 ## Technology stack
 
 | Layer | Technologies & methods |
@@ -77,3 +79,4 @@ The results interface presents selected GCPs, optimization criteria, alternative
 | WebGIS application | Python, FastAPI, Leaflet, REST API, GeoJSON |
 | Data storage | PostgreSQL/PostGIS support; SQLite for local operation |
 | Languages | Python, JavaScript, SQL, HTML, CSS |
+
